@@ -48,6 +48,17 @@ src/
 - Java
 - Eclipse IDE
 
+## Example Output
+
+```text
+Juan DNI: 123 | Materias: 3
+Pedro DNI: 101112 | Materias: 3
+
+Ana DNI: 456 | No autorizado: No es alumno regular
+
+Porcentaje de alumnos que pueden votar: 80.0%
+```
+
 ## Author
 
 Facundo Quiroga
